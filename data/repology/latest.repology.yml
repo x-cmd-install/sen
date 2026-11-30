@@ -1,45 +1,3 @@
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: sen
-  binnames:
-    - sen
-  visiblename: sen
-  version: 0.6.1
-  origversion: 0.6.1-0.1
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - admin
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: sen
-  binnames:
-    - sen
-  visiblename: sen
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - admin
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: sen
-  binnames:
-    - sen
-  visiblename: sen
-  version: 0.6.2
-  origversion: 0.6.2-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: sen
@@ -68,6 +26,34 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: sen
+  binnames:
+    - sen
+  visiblename: sen
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: sen
+  binnames:
+    - sen
+  visiblename: sen
+  version: 0.8.1
+  origversion: 0.8.1-3
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: sen
@@ -81,20 +67,6 @@
     - czchen@debian.org
   categories:
     - universe/misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: sen
-  binnames:
-    - sen
-  visiblename: sen
-  version: 0.6.0
-  origversion: 0.6.0-0.1
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - admin
 - repo: aur
   srcname: sen
   binname: sen
@@ -142,34 +114,6 @@
   version: 0.6.2
   origversion: 0.6.2-2
   status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: sen
-  binnames:
-    - sen
-  visiblename: sen
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: sen
-  binnames:
-    - sen
-  visiblename: sen
-  version: 0.8.1
-  origversion: 0.8.1-3
-  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - czchen@debian.org
@@ -321,6 +265,20 @@
     - MIT
   categories:
     - Unspecified
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: sen
+  binnames:
+    - sen
+  visiblename: sen
+  version: 0.6.2
+  origversion: 0.6.2-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: fedora_43
   subrepo: release
   srcname: sen
@@ -502,6 +460,34 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: sen
+  binnames:
+    - sen
+  visiblename: sen
+  version: 0.6.1
+  origversion: 0.6.1-0.1
+  status: outdated
+  maintainers:
+    - python-apps-team@lists.alioth.debian.org
+    - czchen@debian.org
+  categories:
+    - admin
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: sen
+  binnames:
+    - sen
+  visiblename: sen
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - admin
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: sen
