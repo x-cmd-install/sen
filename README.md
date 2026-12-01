@@ -30,9 +30,9 @@ Overall score: **2.1 / 10**
 
 Lowest-scoring checks:
 
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 1/11 approved changesets -- score normalized to 0
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 
 ## Source
 
@@ -56,25 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last720d | 2024-12-10 | 1 | 5 | 2 | 0 | 3 | 16 |
-
-## Distribution status
-
-Reported by **44** distros on [repology.org](https://repology.org/project/sen). **14** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.8.1` | ✅ latest |
-| Debian 14 | `0.8.1` | ✅ latest |
-| Debian 13 | `0.8.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.8.1` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.7.0` | ⚠️ outdated |
-| Fedora rawhide | `0.8.1` | ✅ latest |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last720d | 2024-12-11 | 1 | 5 | 2 | 0 | 3 | 16 |
 
 ## Improve this data
 
@@ -85,4 +72,4 @@ Install metadata for sen lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:41:00Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:20:44Z._
