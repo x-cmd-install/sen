@@ -56,12 +56,25 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last720d | 2024-12-12 | 1 | 5 | 2 | 0 | 3 | 16 |
+| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last720d | 2024-12-14 | 1 | 5 | 2 | 0 | 3 | 16 |
+
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/sen). **14** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.8.1` | ✅ latest |
+| Debian 14 | `0.8.1` | ✅ latest |
+| Debian 13 | `0.8.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.8.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.7.0` | ⚠️ outdated |
+| Fedora rawhide | `0.8.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +85,4 @@ Install metadata for sen lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:48:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:19:02Z._
